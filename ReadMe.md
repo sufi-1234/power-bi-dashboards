@@ -28,7 +28,7 @@ Explore the dashboards below. Each has its own dedicated README with more detail
 
 ## 📊 Data Jobs Dashboard 2.0 (V2 - Single-Page Focus)
 
-![Data Jobs Dashboard 2.0](/images/Project2_Page1.png)
+![Data Jobs Dashboard 2.0](/images/project2_page1.png)
 
 
 
